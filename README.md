@@ -76,7 +76,17 @@
 
  <!--===========SYSTEMS TOOLS=============-->
 <h3 align="center">- Systems Analysis &amp; Design -</h3>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/draw.io-C900FF?style=for-the-badge&logo=diagramsdotnet&logoColor=white&labelColor=1B1340" alt="draw.io" /><br/>
+  <b>Process and architecture modeling:</b> flowcharts, UML (use case, sequence and class diagrams) and network topologies.
+</p>
+ 
+<p align="center">
+  <!-- link to assets folder: assets/drawsql.png -->
+  <img src="./assets/drawsql.png" height="28" alt="drawSQL logo" />&nbsp;<img src="https://img.shields.io/badge/drawSQL-7B2CBF?style=for-the-badge&labelColor=1B1340" alt="drawSQL" /><br/>
+  <b>Database design:</b> Entity-Relationship (ER) modeling and relational schemas.
+</p>
+<!--
 <table align="center">
   <tr>
     <td align="center">
@@ -86,13 +96,13 @@
   </tr>
   <tr>
     <td align="center">
-       <!--link carpeta assets/drawsql.png-->
+       <!--link carpeta assets/drawsql.png--
       <img src="./assets/drawsql.png" height="28" alt="drawSQL logo" />&nbsp;<img src="https://img.shields.io/badge/drawSQL-7B2CBF?style=for-the-badge&labelColor=1B1340" alt="drawSQL" />
     </td>
     <td><b>Database design:</b> Entity-Relationship (ER) modeling and relational schemas.</td>
   </tr>
 </table>
-
+-->
 <!-- ============ 7 · CLOSING ============ -->
 <p align="center">
     <a href="https://github.com/CamilaReyes-code">
