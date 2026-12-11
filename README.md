@@ -23,7 +23,7 @@
 <!-- ============ 4 · TYPING TEXT + CONTACT ============ -->
 <p align="center">
   <a href="mailto:cam.r.dev.07@gmail.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Doto&weight=500&size=18&pause=1000&color=C900FF&background=22173939&center=true&vCenter=true&width=435&height=40&lines=Contact+me+in..." alt="Contact me..." />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Doto&weight=500&size=18&pause=1000&color=C900FF&background=22173939&center=true&vCenter=true&width=435&height=40&lines=Contact+me+..." alt="Contact me..." />
   </a>
 </p>
 
