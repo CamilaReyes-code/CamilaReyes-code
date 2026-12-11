@@ -13,9 +13,6 @@
 <!-- ============ 3 · ABOUT ME ============ -->
 <h2 align="center">✦ About me ✦</h2>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=CamilaReyes-code&theme=neon" alt="CamilaReyes-code about visual" />
-</p>
 
 <p align="center">
   - Systems Analysis student bridging technical logic with user-centered design.<br/>
